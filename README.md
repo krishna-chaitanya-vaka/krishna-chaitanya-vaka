@@ -18,9 +18,6 @@ Right now I'm working on **English Gyani** at IISc SPIRE Lab: an AI-powered Engl
 
 ---
 
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=krishnachaitanya4&show_icons=true&theme=github_dark&hide_border=true&count_private=true" />
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs?username=krishnachaitanya4&layout=compact&theme=github_dark&hide_border=true&langs_count=5" />
-
 ---
 
 [LinkedIn](https://linkedin.com/in/krishna-chaitanya-vaka) · [LeetCode](https://leetcode.com/u/krishnachaitanya055/) · krishnachaitanya055@gmail.com
