@@ -1,0 +1,172 @@
+%-------------------------
+% Name: Krishna Chaitanya
+% Domain: Android Application Development
+% Experience: 2 Years 7 Months
+%-------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\setlength{\footskip}{4.08003pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Krishna Chaitanya} \\ \vspace{1pt}
+    \small \href{tel:+917095153945}{\underline{(+91) 70951 53945}} $|$
+    \href{mailto:krishnachaitanya055@gmail.com}{\underline{krishnachaitanya055@gmail.com}} $|$
+    \href{https://github.com/krishna-chaitanya-vaka}{\underline{github.com/krishna-chaitanya-vaka}}
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Summary}
+\begin{itemize}[leftmargin=0in, label={}]
+    \small{\item{
+    Android Developer with 2.5+ years of experience building production-grade apps, SDKs, and secure architectures for large-scale platforms. Currently the sole developer of an AI-powered, government-funded English learning app and its backend at IISc SPIRE Lab, Bengaluru. Skilled in Kotlin, Jetpack Compose, on-device ML integration (TFLite/LiteRT), modular architecture, and end-to-end security compliance (VAPT).
+    }}
+\end{itemize}
+
+%-----------EXPERIENCE-----------
+\section{Professional Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Android Application Developer }{March 2026 -- Present}
+      {Indian Institute of Science (IISc), Bengaluru}{}
+      \resumeItemListStart
+        \resumeItem{Sole developer of the Android application for \textbf{English Gyani} -- a government-sponsored, public-scale AI-powered English learning platform built at IISc's Signal Processing Interpretation and REpresentation (SPIRE) Lab.}
+        \resumeItem{Architected the app from scratch using \textbf{MVVM + Modular Architecture} with Hilt (DI), Jetpack Compose, and Kotlin Coroutines/Flow, following the latest Android Jetpack standards.}
+        \resumeItem{Solely designed and developed \textbf{Flask-based REST APIs} (Python + Docker), owning the full backend lifecycle independently to power the app's core services.}
+        \resumeItem{Integrated on-device ML models (TFLite/LiteRT) into the Android app, bridging research model outputs from the SPIRE Lab team into a production-ready mobile experience.}
+        \resumeItem{Platform targets employability improvement for Indian graduates by addressing spoken English proficiency gaps at scale.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Android Application Developer}{May 2024 -- March 2026}
+      {CarTrade Tech Limited}{}
+      \resumeItemListStart
+        \resumeItem{Architected and delivered a \textbf{Lead Management SDK} for OLX Business, enabling lead tracking and CRM integration across multiple internal apps via modular design and internal Maven publishing.}
+        \resumeItem{Shipped features, analytics pipelines, and shared component libraries across \textbf{3 production apps} -- CarTrade Exchange, MG Reassure DMS (MG Motors), and SAMIL Bids (Shriram Automall).}
+        \resumeItem{Migrated legacy XML UIs to \textbf{Jetpack Compose with MVVM architecture}, significantly reducing debugging time and improving codebase maintainability and rendering performance.}
+        \resumeItem{Engineered an internal \textbf{Dent Map SDK} for vehicle inspection -- implemented color-coded hit testing to auto-detect tapped car parts, eliminating manual dropdown selection and \textbf{reducing part mismapping errors from 8--10\% to near zero}.}
+        \resumeItem{Designed an \textbf{offline-first architecture} using Room DB, Kotlin DataStore, and SharedPreferences -- delivering near \textbf{100\% app availability without network coverage} and enabling field staff to inspect \textbf{\textasciitilde30\% more vehicles} in the same timeframe.}
+        \resumeItem{Fine-tuned and embedded a \textbf{CNN-based number plate detection and segmentation model (TFLite)} for on-device inference, enabling automatic number plate blurring across varying car angles for privacy compliance.}
+        \resumeItem{Enforced \textbf{end-to-end API security} using Retrofit with JWT authentication, custom interceptors, SSL pinning, and payload encryption for secure data transactions.}
+        % \resumeItem{Enforced \textbf{VAPT compliance} via ProGuard configuration, root detection, and anti-tampering checks to prevent reverse engineering and runtime threats.}
+        \resumeItem{Embedded Firebase Crashlytics, Google Analytics, and in-house event tracking across production apps for real-time observability and monitoring.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------SKILLS-----------
+\section{Skills}
+\begin{itemize}[leftmargin=0in, label={}]
+    \small{\item{
+     \textbf{Languages:} Kotlin, Java, Python \\
+     \textbf{UI \& Frameworks:} Jetpack Compose, XML, ViewBinding, DataBinding \\
+     \textbf{Architecture:} MVVM, Clean Architecture, Modular Architecture \\
+     \textbf{Networking:} Retrofit, Ktor, REST APIs, Flask \\
+     \textbf{Security:} JWT Auth, SSL Pinning, ProGuard, Root Detection, Anti-Tampering, VAPT \\
+     \textbf{On-Device ML:} TFLite, LiteRT, ML Kit, CNN Model Integration \\
+     \textbf{Data \& Storage:} Room DB, Kotlin DataStore, SharedPreferences \\
+     \textbf{DI \& Async:} Hilt, Kotlin Coroutines, Flow, LiveData \\
+     \textbf{Build \& CI/CD:} Gradle, Maven Publishing, Git, GitHub, GitLab \\
+     \textbf{Monitoring:} Firebase Crashlytics, Google Analytics, Logcat, Postman \\
+     \textbf{Cloud \& DevOps:} Firebase, AWS (EC2, S3, RDS), Docker \\
+      \textbf{Data Structures \& Algorithms} \\
+    }}
+\end{itemize}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Bachelor of Technology -- Computer Science Engineering}{2020 -- 2024}
+      {Aditya College of Engineering}{}
+      \resumeItemListStart
+        \resumeItem{Specialization: Artificial Intelligence and Machine Learning}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------CERTIFICATIONS-----------
+\section{Certifications}
+  \resumeSubHeadingListStart
+    \resumeProjectHeading
+      {\textbf{AWS Cloud Technical Essentials} $|$ \emph{Amazon Web Services via Coursera}}{}
+      \resumeItemListStart
+        \resumeItem{\href{https://coursera.org/share/15c6b36e4e7769c92980a518872cf2eb}{\underline{coursera.org/share/15c6b36e4e7769c92980a518872cf2eb}}}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-------------------------------------------
+\end{document}
